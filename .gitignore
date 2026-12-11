@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.sites-workflow/
+.local/
+*.log
+*.tar.gz
+*.zip

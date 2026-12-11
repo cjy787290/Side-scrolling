@@ -1,0 +1,33 @@
+# Character assets
+
+Mode: built-in image_gen__imagegen; edit / background-extraction; transparent_background=true.
+
+Original sources (read-only):
+- D:\AI推廣委員會\吉祥物設計\GPT預設素材\鯊鯊.png
+- D:\AI推廣委員會\吉祥物設計\GPT預設素材\莉莉亞娜.png
+- D:\AI推廣委員會\吉祥物設計\GPT預設素材\領領熊.png
+
+shark.png: 1331 x 1181 RGBA. Built-in transparent-background edit.
+Prompt:
+Use case: background-extraction.
+Asset type: transparent PNG character sprite for a 2D paper-cut game.
+Input image 1 is the edit target. Remove only the white background. Preserve the exact original shark character as closely as possible: full red wizard hat, blue shark face and body, original eyes and mouth, red robe with cyan circuit patterns, wooden magic staff and cyan orb, and exact upright text "AI" on the orb. Keep the original pose, proportions, line art, colors, shading, shape and all accessories. Do not redesign, change the expression, mirror, rotate, add objects or add a shadow. Preserve white portions of the character. Preserve the cyan magic glow around the orb as soft semitransparent glow. Entire character fully visible including hat tip, staff tip and feet. Tight crop with only a small even transparent margin, no white border. Output a genuine transparent background alpha channel, no checkerboard drawn into the image.
+
+liliana.png: 473 x 642 RGBA. Original source already has transparency. Copied losslessly without generation or editing; no prompt was used.
+
+bear.png: 1254 x 1254 RGBA. Built-in transparent-background edit.
+Prompt:
+Use case: background-extraction.
+Asset type: transparent PNG NPC character sprite for a 2D paper-cut game.
+Input image 1 is the edit target. Remove only the white background. Preserve the exact original bear wizard character as closely as possible: full blue wizard hat with bear ornament and white band, tan bear face, original eyes and mouth, blue robe with cyan circuit patterns, left-hand staff and cyan orb, right-side floating open magic book, cyan runes and magic glow. Keep the original chest badge upright text exactly "AIE", matching the input, do not reinterpret as a new word. Keep original pose, proportions, line art, colors, shading and all accessories. Do not redesign, change expression, mirror, rotate, add objects or add a shadow. Preserve white parts of the hat band, muzzle, collar and pages. Preserve cyan magic effects with semitransparent alpha. Entire character and all effects fully visible including hat tip, staff and feet. Tight crop with only a small transparent margin. Output genuine transparent background alpha channel, no white border or checkerboard.
+
+Notes:
+- Background-extraction model edits may slightly simplify linework and shading compared with source art. Character identity, original pose and defining accessories were visually checked.
+- Keep all character text upright. Do not mirror complete sprites horizontally; use lean/bob/paper sway for the prototype.
+- Generated originals remain under C:\Users\cjy78729\.codex\generated_images\01a26428-d075-7c63-8af1-ce8daaf4b918\.
+
+
+Verified alpha bounding boxes (x, y, width, height):
+shark.png alpha>0: [0,29,1317,1122] / alpha>8: [197,68,987,1035]
+liliana.png alpha>0: [42,92,390,521] / alpha>8: [42,92,390,521]
+bear.png alpha>0: [0,15,1243,1239] / alpha>8: [55,88,1186,1009]

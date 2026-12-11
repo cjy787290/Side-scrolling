@@ -1,0 +1,18 @@
+Mode: built-in image_gen (generate, opaque background).
+Use case: stylized-concept.
+Generated: 2026-12-11 Asia/Taipei.
+Final dimensions: 2172x724 (3:1).
+Source: C:\Users\cjy78729\.codex\generated_images\01a26429-1060-7083-bfe9-a57a417d7fac\exec-86e67dbd-16c3-44b1-963c-b066af93bf39.png
+Visual inspection: straight-on long classroom wall; left door and arched windows, center chalkboard and lectern, right bookshelves and research desk. Bottom approximately 23% is unobstructed floor. No characters or readable words. Suitable for horizontal world background.
+
+Final generation prompt:
+
+Use case: stylized-concept.
+Asset type: production background for a 2D side-scrolling paper-cutout game.
+Primary request: a beautiful magical academy classroom with magic and gentle technology motifs, fully painted environment only.
+Composition: ultra-wide panoramic 3:1 aspect ratio, ideally 3072 by 1024 pixels. A straight-on orthographic side view of ONE long classroom back wall, like a theatrical cutaway. The wall runs horizontally across the entire panorama. Absolutely no vanishing-point room view and no isometric view.
+Scene: left third has a carved wooden entrance door and two tall Gothic arched windows with soft lavender twilight outside; middle has a large dark violet chalkboard with subtle cyan abstract rune diagrams (no readable language), teacher's lectern and a few books close to the back wall; right third has tall elegant bookcases, glowing crystals, potion bottles and a small research desk flush to the back wall. Decorative hanging stars, subdued magical school banners with no text, warm brass fixtures. Preserve lots of continuous wall and floor space, no overcrowding.
+Floor/gameplay: the bottom 25 percent is a continuous flat unobstructed warm wooden floor walkway spanning the entire image; NO desks, chairs, books, rails, props or obstacles in that foreground strip. Floor meets wall at a single horizontal line across the full width. Characters will later stand on this floor.
+Style: charming polished hand-painted storybook game art, paper texture, clean moderately bold warm ink outlines, soft rounded whimsical shapes, harmonious with cute chibi wizard mascots. Layered paper illustration feel, beautiful but controlled detail. Deep wood brown and muted violet-blue architecture, teal magic accents, gentle warm amber lighting. Keep the upper wall slightly dark so game UI can be overlaid.
+Constraints: NO characters, no people, no animals, no silhouettes, no UI, no frame, no readable text, no logos, no watermark. No extreme lighting, no dramatic camera perspective. All image edges complete and unclipped. Opaque background.
+
