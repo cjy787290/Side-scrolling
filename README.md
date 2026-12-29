@@ -1,5 +1,8 @@
 # 鯊鯊的星霧魔法學園
 
+- [線上遊戲](https://shasha-magic-academy-1211.knobbyshell4.chatgpt.site)
+- [GitHub 專案：Side-scrolling](https://github.com/cjy787290/Side-scrolling)
+
 以 Phaser、JavaScript 與 Vite 製作的 2D 橫向卷軸遊戲雛型。玩家操控鯊鯊，在魔法教室中左右探索，靠近資深夥伴莉莉亞娜或班導領領熊時，角色頭上會出現互動提示。完成兩段對話後，依箭頭前往教室門口。
 
 ## 專案結構
