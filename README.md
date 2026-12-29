@@ -1,3 +1,5 @@
+https://shasha-magic-academy-1211.knobbyshell4.chatgpt.site
+
 # 鯊鯊的星霧魔法學園
 
 - [線上遊戲](https://shasha-magic-academy-1211.knobbyshell4.chatgpt.site)
