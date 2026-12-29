@@ -1,0 +1,19 @@
+Built-in imagegen. New sibling asset; earlier sprite sheets remain unchanged.
+Output: 1536 x 1024, 3 columns x 2 rows, 512 x 512 cells.
+Use first five cells as replacement reach intermediates. Sixth cell is a generated contact reference; production retains original contact and glasses-push frames.
+
+Exact prompt:
+Use case: identity-preserve / precise-object-edit.
+Asset: replacement in-between animation sprites for a game, NOT a new character design.
+Image 1 is exact character/artwork reference: 3 original724x724 cells. Use the FIRST cell for fixed appearance and the RIGHTMOST cell for the target hand orientation. IGNORE the old MIDDLE pose: its vertical index finger beside the cheek is the error we must eliminate.
+Image 2 is supporting game screenshot showing the desired FINAL diagonal hand pose at the nose/glasses bridge, not a scene to redraw.
+Generate ONE transparent sheet, exactly3columns x2rows of equal square cells, preferably2172x1448 overall (logical724x724 each). Reading order is six successive stages of ONE direct reach. Each shows the SAME front-facing waist-up bust, with head, hat, eyes, glasses, torso, other arm and colors identically aligned. Hat fully inside every cell with transparent margin. No labels, lines, grid, captions, counters or background.
+CRITICAL MOTION: From frame1 onward, right hand (VIEWER LEFT) has the SAME slanted orientation as the final pushing hand: index finger points diagonally UP AND RIGHT towards nose bridge, about55degrees above horizontal. The hand rises directly in front of the left chest towards the nose, without first pointing vertically up beside the cheek. Never a vertical finger, never pausing at cheek/ear, never a sudden wrist turn at the end. The fingertip progresses monotonically upward and right on a gentle diagonal arc. Keep natural low elbow and attached cream cuff/teal sleeve under unchanged cape. Five fingers, only index extended.
+Logical coordinates in each724square (origin top left), matching original eyes near311,348 and438,348; mirror NONE:
+1 early reach: fingertip(270,555), wrist(215,647); diagonal pointing UP RIGHT toward nose even here.
+2 rising: fingertip(295,490), wrist(238,587); same slanted hand orientation.
+3 near chin: fingertip(322,435), wrist(264,535); same slanted hand orientation, hand in front of chest, not out beside cheek.
+4 nearing bridge: fingertip(344,393), wrist(284,493); diagonal index line directly aimed at bridge.
+5 just before touch: fingertip(356,375), wrist(295,475), a small gap before bridge, same hand angle.
+6 contact reference: fingertip(362,366), wrist(300,466), match RIGHTMOST ORIGINAL final pose and screenshot. Glasses at original height, not yet pushed up.
+Same amber open eyes, silver bob/side bun, gold half-rim glasses, oversized dark teal wizard hat/green band/gold star, dark teal academy robe/gold embroidery. Head and face do NOT move; no expression changes, no eye closing, no color drift. Change only right arm/hand pose. High fidelity clean original line art and color shading. Genuine transparent alpha outside each bust; no shadow, texture background or watermark.

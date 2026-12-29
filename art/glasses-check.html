@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><title>瑪均推眼鏡畫格檢查</title>
+<style>body{margin:0;background:#302b3b;color:#fff;font:18px sans-serif}header{display:flex;gap:32px;padding:15px}button{font:inherit;padding:8px 20px}canvas{display:block}</style>
+<header><span>左：原始接觸姿勢　右：眼鏡與手指同步上推</span><button id="next">切換抬升幅度</button><output id="distance"></output></header><div id="view"></div>
+<script type="module">
+import Phaser from 'phaser';
+import { prepareGlassesPushFrames, RECEPTION_PUSH_TEXTURE } from '/src/receptionGlassesFrames.js';
+class Check extends Phaser.Scene {
+  preload(){this.load.image('majun','/assets/majun-reception.png');this.load.image('majun-face-clean','/assets/majun-face-clean.png')}
+  create(){
+    ['rest','lift','push'].forEach((name,i)=>this.textures.get('majun').add(name,0,i*724,0,724,724));
+    prepareGlassesPushFrames(this);
+    this.add.image(0,-200,'majun','push').setOrigin(0);
+    const right=this.add.image(640,-200,RECEPTION_PUSH_TEXTURE,'push-up-16').setOrigin(0);
+    let index=2;const shifts=[6,12,16];
+    const label=()=>document.querySelector('#distance').textContent=`上推 ${shifts[index]} 原圖像素`;
+    document.querySelector('#next').onclick=()=>{index=(index+1)%3;right.setFrame(`push-up-${shifts[index]}`);label()};label();
+  }
+}
+new Phaser.Game({type:Phaser.CANVAS,parent:'view',width:1280,height:524,backgroundColor:'#514459',scene:Check});
+</script>

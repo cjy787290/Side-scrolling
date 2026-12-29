@@ -1,14 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createQuest, getDialogue, completeDialogue, getObjective, getNearestNpc, movePlayer } from '../src/quest.js';
+import { createQuest, restoreQuest, getChecklist, getDialogue, completeDialogue, getObjective, getNearestNpc, movePlayer } from '../src/quest.js';
+import { arriveAtExit, CLASSROOM_EXIT } from '../src/exit.js';
 
 const finish = (quest, npcId) => completeDialogue(quest, getDialogue(npcId, quest));
 
-test('the first lesson progresses only through teacher, bear, teacher and grants each reward once', () => {
+test('the lesson progresses through partner, bear and door without a second partner visit', () => {
   const initial = createQuest();
   assert.deepEqual(initial, { stage: 'meet', hasSpellbook: false, rewardClaimed: false });
   assert.deepEqual(getObjective(initial), {
-    title: '入學第一課', description: '向莉莉亞娜老師報到', target: 'liliana', step: 1, complete: false,
+    title: '入學第一課', description: '向資深夥伴莉莉亞娜報到', target: 'liliana', step: 1, complete: false,
   });
 
   const registered = finish(initial, 'liliana');
@@ -20,22 +21,21 @@ test('the first lesson progresses only through teacher, bear, teacher and grants
   const bookDialogue = getDialogue('bear', registered);
   assert.equal(bookDialogue.reward.id, 'spellbook');
   const withBook = completeDialogue(registered, bookDialogue);
-  assert.equal(withBook.stage, 'return');
+  assert.equal(withBook.stage, 'exit');
   assert.equal(withBook.hasSpellbook, true);
-  assert.equal(withBook.rewardClaimed, false);
-  assert.equal(getObjective(withBook).target, 'liliana');
+  assert.equal(withBook.rewardClaimed, true);
+  assert.equal(getObjective(withBook).target, 'exit');
   assert.equal(getObjective(withBook).step, 3);
   assert.strictEqual(completeDialogue(withBook, bookDialogue), withBook, 'old reward cannot be claimed twice');
   assert.equal(getDialogue('bear', withBook).reward, undefined);
   assert.strictEqual(finish(withBook, 'bear'), withBook);
 
-  const finalDialogue = getDialogue('liliana', withBook);
-  assert.equal(finalDialogue.reward.id, 'apprentice-badge');
-  const completed = completeDialogue(withBook, finalDialogue);
+  assert.strictEqual(finish(withBook, 'liliana'), withBook, 'returning to the partner is optional');
+  const completed = arriveAtExit(withBook, CLASSROOM_EXIT.x);
   assert.deepEqual(completed, { stage: 'complete', hasSpellbook: true, rewardClaimed: true });
   assert.equal(getObjective(completed).complete, true);
   assert.equal(getObjective(completed).target, null);
-  assert.strictEqual(completeDialogue(completed, finalDialogue), completed);
+  assert.strictEqual(arriveAtExit(completed, CLASSROOM_EXIT.x), completed);
   for (const npcId of ['liliana', 'bear']) {
     assert.equal(getDialogue(npcId, completed).reward, undefined);
     assert.strictEqual(finish(completed, npcId), completed);
@@ -46,7 +46,8 @@ test('visiting the bear early or revisiting the teacher cannot skip the book', (
   const initial = createQuest();
   const early = getDialogue('bear', initial);
   assert.equal(early.nextStage, undefined);
-  assert.ok(early.lines.some(line => line.text.includes('報到')));
+  assert.deepEqual(early.lines, [{ speaker: '領領熊', text: '先去找你的資深夥伴唷~' }]);
+  assert.equal(early.reward, undefined);
   assert.strictEqual(completeDialogue(initial, early), initial);
   const registered = finish(initial, 'liliana');
   assert.strictEqual(finish(registered, 'liliana'), registered);
@@ -55,7 +56,7 @@ test('visiting the bear early or revisiting the teacher cannot skip the book', (
 });
 
 test('opening and abandoning a conversation leaves the quest untouched and allows restarting it', () => {
-  for (const quest of [createQuest(), finish(createQuest(), 'liliana'), finish(finish(createQuest(), 'liliana'), 'bear')]) {
+  for (const quest of [createQuest(), finish(createQuest(), 'liliana')]) {
     const npcId = getObjective(quest).target;
     const before = structuredClone(quest);
     const abandoned = getDialogue(npcId, quest);
@@ -69,7 +70,7 @@ test('opening and abandoning a conversation leaves the quest untouched and allow
 
 test('every conversation line contains a speaker and non-empty text', () => {
   let quest = createQuest();
-  for (const stage of ['meet', 'book', 'return', 'complete']) {
+  for (const stage of ['meet', 'book', 'exit', 'complete']) {
     assert.equal(quest.stage, stage);
     for (const npcId of ['liliana', 'bear']) {
       const dialogue = getDialogue(npcId, quest);
@@ -82,9 +83,38 @@ test('every conversation line contains a speaker and non-empty text', () => {
         assert.ok(line.text.length > 0);
       });
     }
-    if (stage !== 'complete') quest = finish(quest, getObjective(quest).target);
+    if (stage === 'exit') quest = arriveAtExit(quest, CLASSROOM_EXIT.x);
+    else if (stage !== 'complete') quest = finish(quest, getObjective(quest).target);
   }
   assert.throws(() => getDialogue('missing', quest), RangeError);
+});
+
+test('each checklist check completes only after its corresponding conversation or door visit', () => {
+  const initial = createQuest();
+  const partner = finish(initial, 'liliana');
+  const bear = finish(partner, 'bear');
+  const arrived = arriveAtExit(bear, CLASSROOM_EXIT.x);
+  assert.deepEqual(getChecklist(initial).map(step => step.done), [false, false, false]);
+  assert.deepEqual(getChecklist(partner).map(step => step.done), [true, false, false]);
+  assert.deepEqual(getChecklist(bear).map(step => step.done), [true, true, false]);
+  assert.deepEqual(getChecklist(arrived).map(step => step.done), [true, true, true]);
+  assert.equal(getChecklist(initial)[0].title, '向資深夥伴報到');
+  assert.ok(getChecklist(initial)[1].description.includes('班導領領熊'));
+  assert.equal(getChecklist(initial)[2].title, '出發到其他地方吧');
+});
+
+test('old saves preserve NPC progress and resume the new door objective', () => {
+  assert.deepEqual(restoreQuest({ stage: 'meet' }, 1), createQuest());
+  assert.deepEqual(restoreQuest({ stage: 'book' }, 1), { stage: 'book', hasSpellbook: false, rewardClaimed: false });
+  for (const stage of ['return', 'complete']) {
+    const restored = restoreQuest({ stage }, 1);
+    assert.deepEqual(restored, { stage: 'exit', hasSpellbook: true, rewardClaimed: true });
+    assert.deepEqual(getChecklist(restored).map(step => step.done), [true, true, false]);
+  }
+  assert.deepEqual(restoreQuest({ stage: 'complete' }, 2), { stage: 'complete', hasSpellbook: true, rewardClaimed: true });
+  assert.deepEqual(restoreQuest({ stage: 'meet', hasSpellbook: true, rewardClaimed: true }, 2), createQuest());
+  assert.deepEqual(restoreQuest({ stage: 'missing' }, 2), createQuest());
+  assert.deepEqual(restoreQuest(null), createQuest());
 });
 
 test('nearest NPC uses an inclusive range, one closest target and a stable tie break', () => {

@@ -1,0 +1,17 @@
+Built-in imagegen. Original character file preserved.
+Exact prompt:
+Use case: identity-preserve, animated game sprite sheet.
+Input is the EXACT original Liliana character, edit/reference target. Keep brown bob hair, warm brown eyes, cheerful open smile, large purple witch hat with pink band and gold buckle, small gold star at hat tip, purple circuit-pattern kimono robe with blue circuitry, brown belt and boots. Do not redesign or change colors.
+Produce ONE genuine transparent sprite atlas with 4 columns x2 rows, 8 equal square512x512 cells, 2048x1024 overall preferred. Full body in EVERY cell, same aligned feet and head position, same size. No grid, labels, text or scene.
+Animation uses HER RIGHT HAND, on VIEWER LEFT, the arm originally hanging DOWN. Her OTHER arm on VIEWER RIGHT stays extended palm-up EXACTLY like original, never moves.
+The lowered hand rises directly on a gentle diagonal toward the viewer-left side of the hat brim, next to the left temple above the eye. Fingertips are gently curved to catch and lift the brim with thumb/index, not a rigid pointing finger. Low natural elbow, wrist naturally bent, no detached shoulder or extra hands, no arm in front of eyes/nose.
+Read cells left-to-right top-to-bottom:
+0 reference rest: original relaxed lowered hand, other hand extended.
+1 low reach: right hand starts lifting along left side of chest, fingertips already angled toward same-side brim.
+2 middle reach: elbow bent, hand beside lower cheek but continuously aimed up to brim, not stopping or pointing vertically away.
+3 almost there: fingertips a short gap below viewer-left brim above temple, hand remains beside face.
+4 touch: thumb and fingertips lightly catch the same-side brim.
+5 gentle adjustment: fingertips and left brim rise slightly together, no head movement.
+6 highest adjustment and brief hold: only very small hat tilt/lift, cheerful expression unchanged, eyes OPEN for game blink overlay.
+7 release: brim restored, fingertips a short distance below brim beginning to withdraw.
+Make these a smooth sequence with consistent hand/cuff proportions, connected entire sleeve, and same shoulder anchor. All frames keep feet, face, hairstyle, eyes, torso, belt, other arm and colors precisely registered. The original hat must stay purple with the same gold buckle/pink band and star. Only active arm and slight brim movement change. Actual transparent alpha outside character, no black/white/checkerboard background, no shadow, no watermark. Crisp illustrated 2D paper character matching input.

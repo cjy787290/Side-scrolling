@@ -1,0 +1,44 @@
+{
+  "liliana": {
+    "file": "liliana-directions.png",
+    "frames": {
+      "left": {
+        "x": 196,
+        "y": 26,
+        "w": 533,
+        "h": 804,
+        "originX": 0.4643527204502814,
+        "originY": 1
+      },
+      "right": {
+        "x": 1044,
+        "y": 26,
+        "w": 534,
+        "h": 804,
+        "originX": 0.5365168539325843,
+        "originY": 1
+      }
+    }
+  },
+  "bear": {
+    "file": "bear-directions.png",
+    "frames": {
+      "left": {
+        "x": 26,
+        "y": 68,
+        "w": 828,
+        "h": 750,
+        "originX": 0.5042270531400966,
+        "originY": 1
+      },
+      "right": {
+        "x": 913,
+        "y": 68,
+        "w": 828,
+        "h": 750,
+        "originX": 0.5042270531400966,
+        "originY": 1
+      }
+    }
+  }
+}

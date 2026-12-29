@@ -1,0 +1,4 @@
+Built-in imagegen. Only exposed pixels behind the moving hat are used.
+Exact prompt:
+Use case: precise-object-edit / identity-preserve.
+Input image is the EXACT original Liliana character. Create ONE transparent full-body clean plate of this same girl. Remove ONLY her purple witch hat including gold buckle, band and hanging star. Reveal a natural rounded top of her existing brown bob hair where the hat was. Preserve face, eyes, brows, mouth, cheeks, exact hair below hat, neck, purple circuit-pattern robe, belt, boots and both original arm poses unchanged. Her viewer-left hand stays DOWN, viewer-right arm extended palm-up. Keep original full-body scale and placement as close as possible. All eyes open. No background, no shadows, no extra objects, no text, no new character design. Genuine transparent alpha. This plate will only fill the few pixels of hair exposed by a slight hat adjustment; the game still uses her original face and original purple hat.

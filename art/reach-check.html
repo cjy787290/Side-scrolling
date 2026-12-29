@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><title>瑪均直達鏡橋動作檢查</title>
+<style>body{margin:0;background:#302b3b;color:#fff;font:18px sans-serif}header{display:flex;gap:24px;padding:15px;align-items:center}button{font:inherit;padding:8px 16px}canvas{display:block}</style>
+<header><span>左：斜向抬手中間圖　右：接觸鏡橋</span><button id="previous">前一格</button><button id="next">下一格</button><output id="pose"></output></header><div id="view"></div>
+<script type="module">
+import Phaser from 'phaser';
+import ART from '/src/reception-art.json';
+import { prepareReceptionFrames, receptionArtwork } from '/src/receptionFrames.js';
+class Check extends Phaser.Scene {
+  preload(){
+    this.load.image('majun','/assets/majun-reception.png');
+    this.load.image('majun-face-clean','/assets/majun-face-clean.png');
+    this.load.image('majun-inbetweens','/assets/'+ART.file);
+  }
+  create(){
+    ['rest','lift','push'].forEach((name,i)=>this.textures.get('majun').add(name,0,i*724,0,724,724));
+    prepareReceptionFrames(this);
+    let index=3;
+    const initial=receptionArtwork(ART.frames[index].name);
+    const current=this.add.image(0,-200,initial.texture,initial.frame).setOrigin(0);
+    this.add.image(640,-200,'majun','push').setOrigin(0);
+    const show=()=>{const art=receptionArtwork(ART.frames[index].name);current.setTexture(art.texture,art.frame);document.querySelector('#pose').textContent=(index+1)+'/5 '+ART.frames[index].name};
+    document.querySelector('#next').onclick=()=>{index=(index+1)%ART.frames.length;show()};
+    document.querySelector('#previous').onclick=()=>{index=(index+ART.frames.length-1)%ART.frames.length;show()};show();
+  }
+}
+new Phaser.Game({type:Phaser.CANVAS,parent:'view',width:1280,height:524,backgroundColor:'#514459',scene:Check});
+</script>

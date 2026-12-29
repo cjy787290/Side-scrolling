@@ -1,0 +1,6 @@
+{
+  "cell": 887,
+  "upper": { "pivotX": 445, "pivotY": 220, "endX": 445, "endY": 700 },
+  "forearm": { "pivotX": 383, "pivotY": 737, "endX": 432, "endY": 465 },
+  "hand": { "pivotX": 432, "pivotY": 465, "endX": 498, "endY": 143 }
+}

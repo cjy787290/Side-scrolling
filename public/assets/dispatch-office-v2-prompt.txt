@@ -1,0 +1,12 @@
+2026-12-24 · 調度處可移動場景
+Tool: built-in image_gen, not CLI
+Final asset: public/assets/dispatch-office-v2.png
+Source: C:/Users/cjy78729/.codex/generated_images/01a26421-aba0-7d20-ac97-57edca31495a/exec-318234d5-6702-4300-aa31-5801eb9cc218.png
+
+Use case: stylized-concept
+Asset type: production background for a 2D horizontal side scrolling paper character fantasy academy game. Extremely wide panoramic composition, 3:1 aspect ratio, target 3072x1024.
+Primary request: redesign a cozy magical academy dispatch office. Front-facing side-view room with a continuous flat walkable stone floor across the bottom 25 percent, floor baseline for characters at 86% image height. Keep foreground floor entirely clear for the walking protagonist.
+On the LEFT of the room (x 8%-30%) place an elegant carved wooden reception counter, desk top at around 58% image height. Behind its center reserve a conspicuously OPEN EMPTY SPACE for a future seated NPC: a simple empty chair behind the desk, unobstructed backdrop above desk with clear space for the seated person's head and shoulders from y30% to58%. No objects, lamps or papers blocking this empty character slot. Counter can have a few small papers and quill at its edges only. No person at the desk.
+Exactly TWO very large tall carved wooden BOOKCASES filled with old magical books: one at x40%-58%, second at x66%-84%. Both are distinct full-sized bookcases from about y15% to69%, with broad visible shelves. A small warm wall lantern between them. At far right an arched violet twilight window and a visible wooden exit door near x94%. Restrained teal banners, brass details, warm crystal lantern lighting, purple stone walls, wood and honey gold trim. Modest decorative academy crest above the counter, no giant central blank noticeboard.
+Style: polished hand-painted 2D storybook game environment, warm cozy fantasy, clean dark outlines, painterly shading matching cute paper cutout wizard characters, detailed architecture. Mostly straight-on elevation with very mild perspective; no top-down view or dramatic vanishing point.
+Constraints: exactly two large bookcases, left counter and room behind it ready for a seated NPC added later, spacious clear horizontal foreground floor, no characters or creatures, no letters, no signs or readable text, no UI, no watermarks. Entire room should fill the panoramic canvas.

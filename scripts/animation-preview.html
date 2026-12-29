@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>角色待機與眨眼預覽</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #171723; color: #f8edda; font-family: "Microsoft JhengHei", sans-serif; }
+      main { width: min(1560px, calc(100% - 32px)); margin: 0 auto; padding: 24px 0 32px; }
+      h1 { font-size: clamp(20px, 3vw, 28px); margin: 0 0 10px; }
+      p { margin: 0 0 16px; color: #c7bdd3; font-size: 14px; line-height: 1.6; }
+      .toolbar { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 12px; }
+      button { border: 1px solid #75617e; border-radius: 8px; background: #2d293b; padding: 10px 19px; color: #f8edda; font: inherit; font-size: 15px; cursor: pointer; }
+      button:hover { background: #40344d; }
+      button[aria-pressed="true"] { color: #191820; background: #e9ce93; border-color: #f7dfa9; }
+      button:focus-visible { outline: 3px solid #8bc8e2; outline-offset: 3px; }
+      button:disabled { opacity: .4; cursor: wait; }
+      #status { min-height: 24px; margin: 0 0 12px; font-size: 13px; color: #b5c9d0; }
+      #preview { width: 100%; }
+      #preview canvas { display: block; width: 100%; height: auto; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>角色待機與眨眼預覽</h1>
+      <p>比較鯊鯊左右朝向，以及兩位 NPC 的正面、左轉與右轉。切換眼睛狀態時，身體會繼續待機動作。</p>
+      <div class="toolbar" role="group" aria-label="眼睛預覽狀態">
+        <button type="button" data-mode="natural" aria-pressed="true" disabled>自然眨眼</button>
+        <button type="button" data-mode="open" aria-pressed="false" disabled>睜眼</button>
+        <button type="button" data-mode="half" aria-pressed="false" disabled>半閉</button>
+        <button type="button" data-mode="closed" aria-pressed="false" disabled>閉眼</button>
+      </div>
+      <div id="status" role="status">正在載入角色…</div>
+      <div id="preview" role="img" aria-label="八個角色姿勢的待機動作與眨眼預覽"></div>
+    </main>
+    <script type="module" src="./animation-preview.js"></script>
+  </body>
+</html>

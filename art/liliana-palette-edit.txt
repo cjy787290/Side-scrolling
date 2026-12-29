@@ -1,0 +1,24 @@
+Liliana direction palette correction · 2026-12-23
+Mode: built-in image_gen__imagegen (edit)
+transparent_background: true
+
+Edit target / original backup: art/liliana-directions-before-palette.png
+Color reference: public/assets/liliana.png (unchanged)
+Selected edited image: art/liliana-directions-matched.png
+Final game asset: public/assets/liliana-directions.png
+Generated source: C:/Users/cjy78729/.codex/generated_images/01a26421-aba0-7d20-ac97-57edca31495a/exec-d155c9c2-8cfc-4b02-ba26-c64a09abcdea.png
+
+Final prompt:
+Use case: precise-object-edit / palette correction only.
+Input image 1 is the EDIT TARGET: the existing transparent 2-column Liliana left/right direction sprite sheet. Input image 2 is the COLOR REFERENCE ONLY: the original front-facing Liliana portrait.
+Perform ONLY a precise color-grade/recolor of image 1 so that both directional sprites use the exact same muted palette and tonal darkness as image 2. The current direction sheet is too bright, saturated and warm versus the front sprite, causing a visible color flash when a game switches poses.
+Match reference 2: muted dark slate-purple wizard hat (less pink/magenta), subdued plum hat band and robe trim, cool desaturated slate-purple robe, dimmer muted cyan circuit traces (no neon glow), warm but less copper/saturated brown hair, natural cream skin without extra brightness, darker olive-brown boots and belt, subdued gold buckles and star. Preserve the original shading and soft gradient structure but change its palette and exposure to match reference 2 closely.
+CRITICAL PIXEL/GEOMETRY INVARIANTS: keep image 1's exact two sprites, left sprite facing LEFT and right sprite facing RIGHT, their original poses, facial features, eye positions, proportions, hat shape and tip direction, raised hands, all costume details and circuit trace paths, dark outlines, line thickness, visible silhouette bounding boxes, spacing, transparent padding, foot baseline, and canvas layout. Do NOT redesign, rescale, reposition, add, remove, mirror or redraw any feature. No new poses. No front pose added. Keep the two equal square cells side by side in a wide 2:1 canvas, ideally the original 1774 by 887 pixels. Fully transparent alpha background, no white/black/checkerboard backdrop, no labels or captions. This is a color matching production edit of the existing sheet, not a new illustration.
+
+Validation and integration:
+- Output remains 1774 x 887 RGBA with transparency.
+- New alpha > 8 bounds: left (196,26)-(729,830), right (1044,26)-(1578,830).
+- Updated src/npc-art.json to retain the complete hat and boots at the same game height.
+- Retained existing cell-center anchors to avoid shifting character placement.
+- Updated only Liliana direction eyes in src/eye-art.json to match the new frame origin and skin palette.
+- Original front-facing artwork, bear artwork and shark artwork remain unchanged.

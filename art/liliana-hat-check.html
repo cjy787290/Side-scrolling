@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><title>莉莉亞娜扶帽動作檢查</title>
+<style>body{margin:0;background:#514459;color:#fff;font:18px sans-serif}header{display:flex;gap:24px;padding:15px;align-items:center}button{font:inherit;padding:8px 16px}canvas{display:block}</style>
+<header><span>左：原圖　右：扶帽完整圖格</span><button id="previous">前一格</button><button id="next">下一格</button><button id="expression">表情：原本</button><output id="pose"></output></header><div id="view"></div>
+<script type="module">
+import Phaser from 'phaser';
+import ART from '/src/liliana-hat-art.json';
+import {prepareLilianaHatFrames,LILIANA_HAT_TEXTURE,HAT_EXPRESSIONS,lilianaHatFrame} from '/src/lilianaHatFrames.js';
+class Check extends Phaser.Scene {
+  preload(){for(const [key,file] of [['liliana','liliana.png'],['liliana-hat-source',ART.file],['liliana-hat-clean','liliana-hat-clean.png'],['liliana-expressions-source','liliana-expressions.png']])this.load.image(key,'/assets/'+file);}
+  create(){
+    this.textures.get('liliana').add('character',0,42,92,390,521);prepareLilianaHatFrames(this);
+    let index=0,expression=0;
+    this.add.image(40,10,'liliana','character').setOrigin(0);
+    const current=this.add.image(500,10,LILIANA_HAT_TEXTURE,ART.frames[0].name).setOrigin(0);
+    const show=()=>{current.setTexture(LILIANA_HAT_TEXTURE,lilianaHatFrame(ART.frames[index].name,HAT_EXPRESSIONS[expression]));document.querySelector('#pose').textContent=(index+1)+'/7 '+ART.frames[index].name;document.querySelector('#expression').textContent='表情：'+['原本','專注','滿意笑眼','睜眼微笑'][expression]};
+    document.querySelector('#expression').onclick=()=>{expression=(expression+1)%HAT_EXPRESSIONS.length;show()};
+    document.querySelector('#next').onclick=()=>{index=(index+1)%ART.frames.length;show()};
+    document.querySelector('#previous').onclick=()=>{index=(index+ART.frames.length-1)%ART.frames.length;show()};show();
+  }
+}
+new Phaser.Game({type:Phaser.CANVAS,parent:'view',width:960,height:550,backgroundColor:'#514459',scene:Check});
+</script>

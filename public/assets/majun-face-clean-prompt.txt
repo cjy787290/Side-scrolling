@@ -1,0 +1,7 @@
+Built-in imagegen. Source original three-frame sprite sheet is unchanged.
+Only small areas behind the moving glasses/fingertip are used from this clean plate.
+
+Exact prompt:
+Use case: precise-object-edit / identity-preserve.
+Input image is the edit target: a 3-cell horizontal sprite sheet of Majun, each cell724x724.
+Output ONLY a single square transparent PNG of the FIRST (relaxed) character bust, same design and same registered positions. Remove ONLY her gold spectacles from her face, including bridge, lens rims and temple arms; naturally reveal the small areas of skin and eye whites previously behind the thin metal rims. Keep her original two amber eyes and pupils, brows, smile, nose, silver bob and bun, dark teal wizard hat with gold star/green band, embroidered cloak, all colors/lighting and original relaxed arms unchanged. No new face, head angle or expression. Do not remove eyes or eyebrows. No glasses anywhere. One front-facing waist-up bust centered exactly like the original first cell: hat top near y8, eyes near (311,348) and(438,348), same apparent size and waist cut at bottom of a724x724 logical cell. Genuine transparent alpha outside character, no extra objects, no border, no text. This is a clean underlying face plate for a game; only thin regions formerly covered by glasses will be used, so exact face alignment and matching skin are paramount.

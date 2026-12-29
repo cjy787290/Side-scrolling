@@ -1,0 +1,68 @@
+{
+  "majun": {
+    "rest": { "eyes": [
+      { "x": 311, "y": 348, "rx": 28, "ry": 25, "skin": "#FFE6CE", "line": "#543327" },
+      { "x": 438, "y": 348, "rx": 27, "ry": 25, "skin": "#FFE6CE", "line": "#543327" }
+    ] },
+    "lift": { "eyes": [
+      { "x": 311, "y": 348, "rx": 28, "ry": 25, "skin": "#FFE6CE", "line": "#543327" },
+      { "x": 438, "y": 348, "rx": 27, "ry": 25, "skin": "#FFE6CE", "line": "#543327" }
+    ] },
+    "push": { "eyes": [
+      { "x": 311, "y": 348, "rx": 28, "ry": 25, "skin": "#FFE6CE", "line": "#543327" },
+      { "x": 438, "y": 348, "rx": 27, "ry": 25, "skin": "#FFE6CE", "line": "#543327" }
+    ] }
+  },
+  "shark": {
+    "character": {
+      "eyes": [
+        { "x": 363, "y": 421.5, "rx": 44.5, "ry": 53.5, "skin": "#6CACE3", "topSkin": "#5999D2", "bottomSkin": "#6FACE0", "line": "#17232A" },
+        { "x": 608.5, "y": 408, "rx": 36.5, "ry": 50, "skin": "#6BADE4", "topSkin": "#6EADE3", "bottomSkin": "#70ADE1", "line": "#17232A" }
+      ]
+    }
+  },
+  "liliana": {
+    "character": {
+      "eyes": [
+        { "x": 164.5, "y": 195.5, "rx": 26.5, "ry": 24.5, "skin": "#F5E3C8", "topSkin": "#F8E9D0", "bottomSkin": "#F6DDC1", "line": "#4B291C" },
+        { "x": 247, "y": 193.5, "rx": 20.5, "ry": 24, "skin": "#F6E4CA", "topSkin": "#FBEBD5", "bottomSkin": "#F5DCC2", "line": "#4B291C" }
+      ]
+    }
+  },
+  "bear": {
+    "character": {
+      "eyes": [
+        { "x": 481.5, "y": 385.5, "rx": 32.5, "ry": 32.5, "skin": "#D49554", "topSkin": "#D69756", "bottomSkin": "#D49453", "line": "#543019" },
+        { "x": 685.5, "y": 385.5, "rx": 32.5, "ry": 32.5, "skin": "#D49654", "topSkin": "#D49654", "bottomSkin": "#D59654", "line": "#543019" }
+      ]
+    }
+  },
+  "liliana-directions": {
+    "left": {
+      "eyes": [
+        { "x": 169, "y": 305, "rx": 21.5, "ry": 31, "skin": "#F1DCC5", "topSkin": "#F0DCC4", "bottomSkin": "#F0DCC4", "line": "#4B291C" },
+        { "x": 276, "y": 304, "rx": 42.5, "ry": 35, "skin": "#F0DCC5", "topSkin": "#EFDBC3", "bottomSkin": "#F0DBC4", "line": "#4B291C" }
+      ]
+    },
+    "right": {
+      "eyes": [
+        { "x": 263, "y": 303, "rx": 42.5, "ry": 35, "skin": "#EEDAC3", "topSkin": "#EFD8C0", "bottomSkin": "#F0DBC4", "line": "#4B291C" },
+        { "x": 374, "y": 299, "rx": 20.5, "ry": 32, "skin": "#F1DDC7", "topSkin": "#F1DFCA", "bottomSkin": "#F0DCC6", "line": "#4B291C" }
+      ]
+    }
+  },
+  "bear-directions": {
+    "left": {
+      "eyes": [
+        { "x": 302, "y": 288.5, "rx": 19, "ry": 25.5, "skin": "#D69657", "topSkin": "#D69759", "bottomSkin": "#D7995E", "line": "#543019" },
+        { "x": 420, "y": 306.5, "rx": 24.5, "ry": 27.5, "skin": "#D79757", "topSkin": "#D79858", "bottomSkin": "#D89959", "line": "#543019" }
+      ]
+    },
+    "right": {
+      "eyes": [
+        { "x": 441, "y": 303, "rx": 24.5, "ry": 27, "skin": "#D89858", "topSkin": "#D89857", "bottomSkin": "#D99958", "line": "#543019" },
+        { "x": 554.5, "y": 287, "rx": 18.5, "ry": 25.5, "skin": "#D99A5B", "topSkin": "#D79656", "bottomSkin": "#DA9E61", "line": "#543019" }
+      ]
+    }
+  }
+}

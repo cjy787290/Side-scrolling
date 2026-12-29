@@ -1,0 +1,54 @@
+NPC direction artwork
+Mode: built-in image_gen__imagegen
+Intent: edit / identity-preserve
+transparent_background: true
+
+Files:
+- liliana-directions.png (1774 x 887 RGBA)
+- bear-directions.png (1774 x 887 RGBA)
+Each sheet: 2 columns x 1 row, 887 x 887 pixels per cell.
+Left cell faces left. Right cell faces right.
+Frame bounds derived from visible alpha > 8; original images retained without cropping.
+src/npc-art.json records sheet frame x/y/w/h, originX = (cellCenterX - bboxX) / bboxWidth, originY = 1.
+
+Reference/edit targets:
+- public/assets/liliana.png
+- public/assets/bear.png
+Both were inspected with view_image before editing.
+
+Liliana prompt:
+Use case: identity-preserve.
+Input image 1 is the edit target/reference character Liliana, a cute chibi witch.
+Create two new direction poses of this exact SAME witch: Asset type: production transparent PNG NPC direction sprite sheet for a 2D paper-cut game.
+Composition: exactly 2 equal-width columns, 1 row, exactly 2 instances of the SAME character, one per cell. LEFT CELL: the character turns head and torso to face LEFT (3/4 side view, eyes clearly looking to the left). RIGHT CELL: the character turns head and torso to face RIGHT (3/4 side view, eyes clearly looking to the right). Do not make either front-facing. Same body scale, same character height and same calm standing pose in both cells. Entire hat, hands, accessories, clothing, and feet visible, never cropped. Align soles to the same horizontal baseline, align the midpoint between the feet to the exact horizontal center of each cell. Reserve transparent padding around every side; the two poses must never touch or overlap. Wide landscape sheet, two equal square cells. Genuine transparent background alpha, not a checkerboard illustration. No labels, no captions, no UI, no shadow, no environment. Preserve identity and recognizable design faithfully from reference.
+Subject invariants: brown bob hairstyle, warm brown eyes, friendly small smile, large purple pointed wizard hat with purple band and square gold buckle and small gold star at hat tip, purple robe with cyan circuit traces, white collar, maroon neck ribbon, brown belt and gold buckle, brown boots. Keep both sleeves and both hands. Preserve the paper illustration style, clean dark outlines and smooth colored shading. Gently open one hand in a welcoming gesture in both directional views. Do not redesign her costume or change her identity. Exactly one witch in each of the 2 cells.
+
+Bear prompt:
+Use case: identity-preserve.
+Input image 1 is the edit target/reference character, a cute chibi bear wizard.
+Create two new direction poses of this exact SAME bear: Asset type: production transparent PNG NPC direction sprite sheet for a 2D paper-cut game.
+Composition: exactly 2 equal-width columns, 1 row, exactly 2 instances of the SAME character, one per cell. LEFT CELL: the character turns head and torso to face LEFT (3/4 side view, eyes clearly looking to the left). RIGHT CELL: the character turns head and torso to face RIGHT (3/4 side view, eyes clearly looking to the right). Do not make either front-facing. Same body scale, same character height and same calm standing pose in both cells. Entire hat, hands, accessories, clothing, and feet visible, never cropped. Align soles to the same horizontal baseline, align the midpoint between the feet to the exact horizontal center of each cell. Reserve transparent padding around every side; the two poses must never touch or overlap. Wide landscape sheet, two equal square cells. Genuine transparent background alpha, not a checkerboard illustration. No labels, no captions, no UI, no shadow, no environment. Preserve identity and recognizable design faithfully from reference.
+Subject invariants: tan/brown bear fur, round ears, cream muzzle, original friendly eyes and mouth, blue pointed wizard hat with white band and small bear ornament, blue robe with cyan circuit traces and stars, staff with glowing cyan orb in one hand, floating open gold-and-brown magic book beside the other hand, cyan magical runes and glow. Keep the staff and the open book in BOTH views, with enough padding that magic effects fit within each cell.
+Chest badge exact text: "AI". The letters A then I MUST remain upright and read correctly left-to-right in BOTH cells. Never mirror the text. Physically redraw the badge for each viewpoint, do not simply flip a finished image. No extra badge text. Preserve white hat band, cream muzzle, white collar and book pages. Preserve paper illustration style, clean dark outlines and smooth colored shading. Exactly one bear in each of the 2 cells.
+
+Validation:
+- Both sheets genuine alpha range 0..255, transparent outside characters.
+- Liliana left and right are both height 798px; bear left and right are both height 750px.
+- Complete hats and feet, no overlapping poses, same baseline per sheet.
+- Bear chest labels show upright "AI" in both directions.
+- Liliana costume, brown hair, purple hat, cyan circuits retained.
+- Bear blue hat, bear ornament, blue circuit robe, staff, book and cyan magic retained.
+- Slightly different 3/4 linework is inherent to newly illustrated poses.
+- Existing assets were not modified.
+
+Generated originals:
+- C:\Users\cjy78729\.codex\generated_images\01a26428-d075-7c63-8af1-ce8daaf4b918\exec-1a7bc066-1bac-4feb-aed6-c2dcf9a7ac47.png
+- C:\Users\cjy78729\.codex\generated_images\01a26428-d075-7c63-8af1-ce8daaf4b918\exec-37262e6f-279e-4b69-ab54-42dedcbbef36.png
+
+Palette correction · 2026-12-23:
+Liliana direction sheet was edited with built-in image_gen__imagegen to match
+the original front-facing portrait's muted purple, brown and gold palette.
+The original direction sheet is backed up at art/liliana-directions-before-palette.png.
+Full prompt and integration notes: art/liliana-palette-edit.txt.
+Current sheet remains 1774 x 887 RGBA; src/npc-art.json and src/eye-art.json
+were updated for the edited alpha bounds and skin tones. Bear artwork is unchanged.

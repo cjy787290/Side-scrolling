@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>任務互動檢查</title>
+    <style>
+      body { margin: 0; padding: 32px; color: #f3ead9; background: #242738; font: 16px/1.8 "Microsoft JhengHei",sans-serif; }
+      main { max-width: 760px; margin: auto; } h1 { font-size: 25px; } a { color: #f3d79d; } li { margin: 15px 0; } p { color: #c9c4d1; }
+    </style>
+  </head>
+  <body><main>
+    <h1>任務互動檢查</h1>
+    <p>以下起點只在開發伺服器生效，不讀取或寫入玩家存檔。每個連結都使用正式遊戲的角色、對話與介面。</p>
+    <ol>
+      <li><a href="/?qa=saved-exit">已有兩段完成存檔時重新啟動</a>：點「開始第一堂課」後應從報到開始，所有勾勾熄滅、沒有門口跳窗與箭頭；只有另選「繼續上次冒險」才載入進度，且不重播中央跳窗。</li>
+      <li><a href="/?qa=early-bear">未報到先找班導</a>：按 Q，應只有「先去找你的資深夥伴唷~」，結束後所有任務仍未完成。</li>
+      <li><a href="/?qa=partner">向資深夥伴報到</a>：完整讀完莉莉亞娜對話，手冊第一個勾勾亮起；中途 Esc 不完成。</li>
+      <li><a href="/?qa=registered-bear">報到後與班導對話</a>：先開啟手冊清除提醒，再完整讀完領領熊對話。第二個勾勾亮起、顯示中央門口提示與方向箭頭，手冊提醒再次出現；收藏卡片顯示兩件彩色道具。讀取手冊後重複對話，不應再出現提醒。</li>
+      <li><a href="/?qa=guide">門口引導</a>：開始遊戲後可檢查門口箭頭，往左靠近木門會顯示離開提示；中央跳窗只在正式完成班導對話時顯示。</li>
+      <li><a href="/?qa=door">抵達新生教室門口</a>：開始遊戲後第三步完成，附近顯示「按Q離開」。按 Q 進入五地點校區圖，方向鍵選取、Q／Enter 前往。新生教室與魔法師調度處可進入；教室可再次由門口離開，調度處按 Esc 返回地圖。</li>
+      <li><a href="/?qa=dispatch">瑪均與魔法師調度處</a>：檢查移動、櫃台內坐姿、自然眨眼與偶爾推眼鏡。靠近瑪均按 Q；中途 Esc 不完成，完整讀完四段才點亮第四項任務、取得第三件道具並再次提示手冊更新。查看後重複交談不重發道具或提醒；地圖往返保留進度。底部開發觀察列顯示實際眨眼次數與當前手勢。</li>
+      <li><a href="/?qa=reception">瑪均櫃台近距離檢查</a>：直接站在櫃台旁，檢查衣襟、手臂、木色名牌、眨眼與每 3 秒循環的補間推眼鏡。觀察列會顯示連續補間比例；手肘、袖口應保持連接。桌沿自然擋住腰部，椅背保持在身後。</li>
+    </ol>
+    <p><a href="/">回到一般遊戲</a></p>
+  </main></body>
+</html>

@@ -1,0 +1,11 @@
+2026-12-24 · 校區羊皮紙地圖
+Tool: built-in image_gen (not CLI)
+Final asset: public/assets/campus-parchment.png
+Source: C:/Users/cjy78729/.codex/generated_images/01a26421-aba0-7d20-ac97-57edca31495a/exec-598b2984-045f-417c-a185-3428e2011371.png
+
+Use case: stylized-concept
+Asset type: finished illustrated background for a magical academy campus navigation map, landscape 3:2.
+Primary request: one cohesive antique parchment campus map, all five locations DRAWN ON THE SAME PAPER connected by winding stone paths and gardens. Warm aged ivory parchment with sepia pen-and-ink outlines, muted watercolor washes, elegant fantasy cartography, cozy storybook atmosphere, softly weathered edges and faint folds. Overhead illustrated bird's-eye map, buildings slightly isometric but firmly on continuous terrain, no floating islands.
+Composition: leave a small clear paper margin around the map. Exactly FIVE distinct main building clusters at these normalized centers: (17%,59%) a modest freshman classroom with red tiled roof and small courtyard; (32%,23%) a tall chief sage tower with purple pointed roof and crystal spire; (73%,23%) a broad wizard mutual-aid guild hall with green roofs and welcoming arched entrance; (78%,65%) a wizard dispatch office with burgundy roof, little clock tower and a small noticeboard; (48%,65%) a round astronomical computing observatory with blue celestial dome and brass telescope. Keep each cluster roughly 18% of map width, with some open paper immediately beneath each for UI labels. Surround with delicate trees, hedges, meandering paths, a small stream and bridge; subtle academy outer walls. A decorative compass rose at bottom left, fine border flourishes. Buildings should have visible little unlit windows; game overlays add selection light later.
+Palette: honey parchment, dark umber ink, restrained muted purple, moss green, terracotta and midnight blue watercolor. Clear silhouettes, detailed beautiful illustration suitable for game navigation.
+Constraints: NO text, NO labels, NO lettering, NO UI, NO buttons, NO characters, NO logos or watermark. Do not draw detached asset tiles or separate cards. Fill the landscape image with the single continuous parchment map.

@@ -1,0 +1,16 @@
+Built-in imagegen. Original three-frame asset preserved unchanged.
+Output: majun-reception-inbetweens.png, 1254 x 1254, four 627 x 627 cells (row-major).
+
+Exact prompt:
+Use case: identity-preserve / precise-object-edit.
+Asset type: four in-between animation frames for an existing 2D game character.
+Input image 1 is the EDIT TARGET and exact identity/color/geometry reference: a 3-cell horizontal transparent sprite sheet. Each original cell is 724 x 724: rest, hand beside cheek, index finger at glasses bridge.
+Create ONE new genuinely transparent PNG sprite sheet of EXACTLY FOUR equal square cells in a 2 x 2 grid, preferably 1448 x 1448 overall, cell 724 x 724. No visible grid, cell borders, captions or text. Four full waist-up busts, not detached parts. This sheet adds intermediate poses to the existing artwork; do not redesign the character.
+CRITICAL fixed registration: in EVERY cell copy the same hat, silver bob and side bun, amber open eyes, gold glasses, tiny smile, neck, torso, cape, belt, viewer-right lowered arm and palette from original frame 1. Identical front view and size. Hat top near y=8, eyes centered at (311,348) and (438,348), glasses bridge near (380,364), shoulders around y=500, waist cut at bottom y=724. Hat must have transparent side margin. No head tilting, facial expression changes, new lighting, stretching, added embroidery or color drift. Only her right arm on VIEWER LEFT changes pose, with naturally bent elbow and correct sleeve anatomy attached beneath the existing cape.
+Reading order:
+TOP LEFT A: early lifting between original rest and original cheek pose; elbow bent low, hand at lower chest, raised index fingertip near (265,535), cuff near (230,610).
+TOP RIGHT B: later lifting, index fingertip near (285,465), hand in front of upper chest and below chin, cuff near (245,545).
+BOTTOM LEFT C: between original cheek and bridge poses, index fingertip near (325,382), hand beside the cheek, cuff near (275,470).
+BOTTOM RIGHT D: almost touching the bridge, index fingertip near (360,369), cuff near (300,455); leave a small gap before original final contact pose.
+These are distinct smooth successive stages. Keep the arm, sleeve and hand fully painted as one naturally connected pose, never an added floating shoulder patch. Preserve complete original cape and all unchanged artwork as exactly as possible. Clear clean line art and same dark teal fabric/gold trim/cream cuff/pale skin. Exactly one right hand with five anatomically plausible fingers per cell, only index extended. Eyes remain open for game blink overlays.
+Background: true transparent alpha, no black/white/checkerboard background, no shadows, counter or chair.
